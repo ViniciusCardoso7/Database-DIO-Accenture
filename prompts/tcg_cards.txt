@@ -1,0 +1,31 @@
+[action]
+create a script to create a table in postgresql
+
+[context]
+-the first table is a table to save a pokemon tcg cards
+-the second table is a table to save colletions set
+
+[information]
+
+first table: tbl_cards
+-id
+- hp
+-name
+-type
+-stage
+-info
+-attack
+-damage
+-weak
+-ressis.
+-retreat
+-cardNumberInCollection
+
+Conect tables with FOREIGN KEY
+
+second table: tbl_collections
+-id
+-collectionSetName
+-release Date
+-totalCardsInCollection
+
